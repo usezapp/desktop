@@ -1,6 +1,6 @@
 # Zapp Desktop
 
-Downloads for Zapp Desktop. Get the installer from [Releases](https://github.com/dimsmaul/desktop/releases/latest):
+Downloads for Zapp Desktop. Get the installer from [Releases](https://github.com/usezapp/desktop/releases/latest):
 
 - macOS Apple silicon: `Zapp_<version>_aarch64.dmg`
 - macOS Intel: `Zapp_<version>_x64.dmg`
